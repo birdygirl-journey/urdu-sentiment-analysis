@@ -1,4 +1,224 @@
-text,label
 "مجھے یہ پروجیکٹ بہت پسند آیا",Positive
 "یہ خبر بالکل غلط ہے",Negative
 "آج کا موسم ٹھیک ہے",Neutral
+یہ موبائل واقعی بہت اچھا ہے ,Positive
+Service bohat slow thi ,Negative
+آج موسم خوشگوار ہے,Neutral
+Amazing camera quality!,Positive
+یہ مکمل فراڈ ہے,Negative
+Delivery وقت پر پہنچ گئی ,Positive
+آج دفتر کافی مصروف تھا,Neutral
+Product bilkul bekar nikla ,Negative
+یہ موبائل واقعی بہت اچھا ہے,Positive
+مجھے یہ فلم بہت پسند آئی,Positive
+سروس بہترین تھی,Positive
+یہ پروڈکٹ اپنی قیمت کے لحاظ سے بہترین ہے,Positive
+ڈیلیوری وقت پر ہوئی,Positive
+کورس بہت معلوماتی تھا,Positive
+استاد نے بہت اچھا پڑھایا,Positive
+یہ ایپ بہت آسان ہے,Positive
+میں اس خریداری سے خوش ہوں,Positive
+کھانا بہت لذیذ تھا,Positive
+یہ کتاب بہترین معلومات فراہم کرتی ہے,Positive
+سپورٹ ٹیم نے فوراً مدد کی,Positive
+ویب سائٹ بہت تیز چلتی ہے,Positive
+یہ کیمرہ بہترین تصاویر لیتا ہے,Positive
+سفر بہت آرام دہ تھا,Positive
+مجھے اس کمپنی پر اعتماد ہے,Positive
+یہ فون میری توقعات سے بہتر نکلا,Positive
+سروس نے مجھے متاثر کیا,Positive
+یہ ہوٹل بہت صاف تھا,Positive
+یہ فیچر بہت مفید ہے,Positive
+یہ موبائل بہت خراب ہے,Negative
+مجھے یہ فلم بالکل پسند نہیں آئی,Negative
+سروس انتہائی خراب تھی,Negative
+یہ پروڈکٹ ناقص نکلی,Negative
+ڈیلیوری بہت دیر سے ہوئی,Negative
+کورس وقت کا ضیاع تھا,Negative
+استاد نے واضح نہیں پڑھایا,Negative
+یہ ایپ بار بار بند ہو جاتی ہے,Negative
+میں اس خریداری سے مایوس ہوں,Negative
+کھانا بے ذائقہ تھا,Negative
+یہ کتاب مفید نہیں ہے,Negative
+سپورٹ ٹیم نے کوئی مدد نہیں کی,Negative
+ویب سائٹ بار بار کریش ہو رہی ہے,Negative
+یہ کیمرہ خراب تصاویر لیتا ہے,Negative
+سفر بہت تکلیف دہ تھا,Negative
+مجھے اس کمپنی پر اعتماد نہیں ہے,Negative
+یہ فون پیسوں کا ضیاع ہے,Negative
+سروس بہت سست تھی,Negative
+یہ ہوٹل گندا تھا,Negative
+یہ فیچر کام نہیں کرتا,Negative
+آج موسم خوشگوار ہے,Neutral
+میں دفتر جا رہا ہوں,Neutral
+آج پیر کا دن ہے,Neutral
+یہ فون کالا رنگ کا ہے,Neutral
+میں نئی کتاب پڑھ رہا ہوں,Neutral
+آج اسکول کھلا ہے,Neutral
+ٹرین وقت پر روانہ ہوئی,Neutral
+میں نے آج چائے پی,Neutral
+یہ دکان صبح نو بجے کھلتی ہے,Neutral
+آج بارش ہو رہی ہے,Neutral
+میں نے نئی ایپ انسٹال کی ہے,Neutral
+یہ میٹنگ دوپہر میں ہوگی,Neutral
+میں بازار جا رہا ہوں,Neutral
+یہ خبر آج شائع ہوئی,Neutral
+میں نے آج ورزش کی,Neutral
+یہ راستہ شہر کی طرف جاتا ہے,Neutral
+بس پانچ منٹ میں آئے گی,Neutral
+آج درجہ حرارت معمول کے مطابق ہے,Neutral
+یہ موبائل نیلے رنگ کا ہے,Neutral
+میں نے آج اخبار پڑھا,Neutral
+Amazing service! بہت مزہ آیا,Positive
+Best product ever ❤️,Positive
+یہ واقعی زبردست ہے 👍,Positive
+Delivery bohat fast thi,Positive
+Quality outstanding hai,Positive
+Customer support awesome thi,Positive
+Movie bohat achi thi,Positive
+App bohat smooth chalti hai,Positive
+Camera quality zabardast hai,Positive
+Main bohat khush hoon,Positive
+Service bohat slow thi,Negative
+Worst product ever,Negative
+Quality bilkul bekar hai,Negative
+Delivery bohat late hui,Negative
+App hang karti rehti hai,Negative
+Movie boring thi,Negative
+Support reply hi nahi karta,Negative
+Phone heat bohat karta hai,Negative
+Camera disappointing hai,Negative
+Main is purchase se upset hoon,Negative
+Meeting kal hogi,Neutral
+App update available hai,Neutral
+Phone charging par laga hua hai,Neutral
+Aaj traffic zyada hai,Neutral
+Video upload ho chuki hai,Neutral
+Package deliver ho gaya hai,Neutral
+Main ghar par hoon,Neutral
+System restart ho raha hai,Neutral
+File successfully save ho gayi,Neutral
+Weather normal hai,Neutral
+یہ ریسٹورنٹ کافی مشہور ہے,Neutral
+مجھے یہ رنگ پسند آیا,Positive
+یہ آواز بہت صاف ہے,Positive
+کمپیوٹر بہت تیز چل رہا ہے,Positive
+یہ پرنٹر صحیح کام کر رہا ہے,Positive
+یہ ڈیزائن خوبصورت ہے,Positive
+یہ سروس ناقابل قبول ہے,Negative
+یہ ویب سائٹ بہت سست ہے,Negative
+آواز واضح نہیں آ رہی,Negative
+یہ بیٹری جلد ختم ہو جاتی ہے,Negative
+میں آج گھر پر رہوں گا,Neutral
+یہ فائل محفوظ کر دی گئی ہے,Neutral
+ٹرین شام کو پہنچے گی,Neutral
+یہ گھڑی بہت خوبصورت ہے,Positive
+مجھے اس ریسٹورنٹ کا کھانا بہت پسند آیا,Positive
+یہ لیپ ٹاپ بہت تیز کام کرتا ہے,Positive
+آپ کی محنت قابل تعریف ہے,Positive
+یہ ویب سائٹ استعمال کرنا بہت آسان ہے,Positive
+آج کا دن بہت اچھا گزرا,Positive
+یہ گانا دل کو چھو گیا,Positive
+اس کمپنی کی سروس بہترین ہے,Positive
+یہ ہیڈفون بہترین آواز دیتے ہیں,Positive
+میں اس نتیجے سے بہت خوش ہوں,Positive
+یہ گاڑی بہت آرام دہ ہے,Positive
+آپ کی رہنمائی بہت مفید رہی,Positive
+یہ پروجیکٹ کامیابی سے مکمل ہوگیا,Positive
+مجھے یہ تحفہ بہت پسند آیا,Positive
+یہ کافی بہت مزیدار ہے,Positive
+اس کتاب سے بہت کچھ سیکھنے کو ملا,Positive
+یہ ڈریس بہت خوبصورت لگ رہا ہے,Positive
+اس ہوٹل کا ماحول بہت اچھا تھا,Positive
+یہ اپڈیٹ واقعی مفید ثابت ہوئی,Positive
+یہ سافٹ ویئر بہترین کام کر رہا ہے,Positive
+یہ پروڈکٹ بالکل خراب نکلی,Negative
+مجھے اس فلم سے بڑی مایوسی ہوئی,Negative
+یہ فون بار بار بند ہو جاتا ہے,Negative
+اس ویب سائٹ پر بہت خراب تجربہ رہا,Negative
+یہ گیم بہت بورنگ ہے,Negative
+سروس انتہائی ناقص تھی,Negative
+یہ کتاب میری توقعات پر پوری نہیں اتری,Negative
+ہیڈفون کی آواز خراب ہے,Negative
+یہ گاڑی بار بار خراب ہو رہی ہے,Negative
+میں اس فیصلے سے ناخوش ہوں,Negative
+یہ ایپ بہت زیادہ اشتہارات دکھاتی ہے,Negative
+ڈیلیوری والا بہت دیر سے آیا,Negative
+یہ ریسٹورنٹ دوبارہ نہیں آؤں گا,Negative
+کھانا ٹھنڈا اور بے ذائقہ تھا,Negative
+اس کمپنی کا رویہ مناسب نہیں تھا,Negative
+یہ فیچر صحیح طریقے سے کام نہیں کرتا,Negative
+یہ پرنٹر ہر بار ایرر دیتا ہے,Negative
+مجھے اس سروس پر افسوس ہوا,Negative
+یہ بیگ جلدی خراب ہوگیا,Negative
+یہ کورس بالکل فائدہ مند نہیں تھا,Negative
+میں آج جلدی اٹھا,Neutral
+آج دفتر میں میٹنگ تھی,Neutral
+یہ سڑک کافی مصروف ہے,Neutral
+میں نے نئی کتاب خریدی ہے,Neutral
+آج گرمی زیادہ ہے,Neutral
+یہ فون سفید رنگ کا ہے,Neutral
+ہم شام کو بازار جائیں گے,Neutral
+ٹرین وقت پر روانہ ہوگئی,Neutral
+میں نے آج کافی پی,Neutral
+یہ پروگرام ایک گھنٹے بعد شروع ہوگا,Neutral
+میں آج دوست سے ملا,Neutral
+یہ میرا نیا بیگ ہے,Neutral
+آج بجلی بند تھی,Neutral
+میں نے آج اخبار نہیں پڑھا,Neutral
+یہ عمارت کافی پرانی ہے,Neutral
+ہم کل لاہور جائیں گے,Neutral
+میں کمپیوٹر پر کام کر رہا ہوں,Neutral
+یہ کمرہ کافی بڑا ہے,Neutral
+آج ہوا کافی تیز چل رہی ہے,Neutral
+یہ کتاب الماری میں رکھی ہے,Neutral
+Amazing quality! بہت اچھا لگا,Positive
+Best experience ever!,Positive
+Service outstanding thi ❤️,Positive
+Camera bohat clear pictures leta hai,Positive
+Delivery expected se pehle aa gayi,Positive
+Highly recommended product,Positive
+Teacher bohat supportive thay,Positive
+This app is fantastic!,Positive
+Package safely receive ho gaya,Positive
+Everything worked perfectly,Positive
+Worst service ever!,Negative
+Product bilkul fake nikla,Negative
+Phone ki battery bohat weak hai,Negative
+App install hi nahi hoti,Negative
+Customer support bohat rude thi,Negative
+Delivery cancel ho gayi,Negative
+Movie dekh kar waqt zaya hua,Negative
+Internet bohat slow chal raha hai,Negative
+Headphones kuch din baad kharab ho gaye,Negative
+This purchase was disappointing,Negative
+Meeting 3 baje hogi,Neutral
+Package dispatch ho chuka hai,Neutral
+Aaj office mein kaafi kaam tha,Neutral
+Phone charging par laga hua hai,Neutral
+Weather cloudy hai,Neutral
+File successfully upload ho gayi,Neutral
+Train platform number 2 par hai,Neutral
+Main library mein hoon,Neutral
+New update available hai,Neutral
+System restart ho raha hai,Neutral
+یہ موبائل نیا ماڈل ہے,Neutral
+ہم کل امتحان دیں گے,Neutral
+میں نے آج ورزش نہیں کی,Neutral
+یہ راستہ سیدھا شہر جاتا ہے,Neutral
+آج آسمان صاف ہے,Neutral
+یہ ویڈیو آج اپلوڈ ہوئی ہے,Neutral
+میں شام کو واک پر جاؤں گا,Neutral
+یہ موبائل 256GB اسٹوریج کے ساتھ ہے,Neutral
+آج دفتر میں چھٹی تھی,Neutral
+یہ گاڑی پارکنگ میں کھڑی ہے,Neutral
+آپ نے بہت اچھا انتخاب کیا,Positive
+یہ سروس واقعی قابل تعریف ہے,Positive
+مجھے اس کمپنی کا رویہ پسند آیا,Positive
+یہ کھلونا بچوں کو بہت پسند آیا,Positive
+یہ جیکٹ بہت آرام دہ ہے,Positive
+یہ ڈش بالکل مزیدار نہیں تھی,Negative
+مجھے اس ایپ سے کوئی فائدہ نہیں ہوا,Negative
+یہ لیپ ٹاپ بہت گرم ہو جاتا ہے,Negative
+اس دکان کی قیمتیں کافی زیادہ ہیں,Negative
+میں ابھی گھر واپس آیا ہوں,Neutral
